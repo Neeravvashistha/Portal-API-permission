@@ -1,0 +1,128 @@
+{
+  "id": "a4eb96a8-3c6b-4f9c-9dbe-aaf1203c0188",
+ "name": "Portal API Permissions",
+  "publisher": "DynoCore IT Services",
+  "version": "1.0.0.2",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "eae5779e-7797-4c4c-977e-7516652b7a65",
+      "name": "India TDS",
+      "version": "23.0.12034.12802",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "eddcf82e-482c-49d1-836b-ad0284f2c5b0",
+      "name": "India TCS",
+      "version": "23.0.12034.12802",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "db643212-b7fb-4dd4-b5a8-cb44ac714461",
+      "name": "India GST",
+      "version": "26.4.37194.38700",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "c1eafb3f-e397-468e-bdb4-ecc5c317ca00",
+      "name": "Tax Engine",
+      "version": "23.0.12034.12802",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "d3c551dd-5903-4194-b153-04ced9d29a2c",
+      "name": "India Tax Base",
+      "version": "23.0.12034.12802",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "2dc39818-e0f0-42b6-99eb-ba29dc5f4102",
+      "name": "India Gate Entry",
+      "version": "23.0.12034.12802",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "f1d9b696-156b-4251-b542-34e549fa80e9",
+      "name": "India Voucher Interface",
+      "version": "23.0.12034.12802",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "050f6146-bffd-40de-942c-d0dd510ec20f",
+      "name": "India Reports",
+      "version": "23.0.12034.12802",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "7cf558aa-0700-43e2-bb64-7c9c8f7b984c",
+  "name": "Requisition",
+  "publisher": "Vatsin",
+  "version": "1.2.0.60"
+    },
+    {
+      "id": "6bff1d57-e5b8-4e6e-acf0-e505f98f8caf",
+      "name": "RGP Module",
+      "publisher": "Vatsin",
+      "version": "1.0.0.111"
+    },
+    {
+      "id": "a113f979-43db-4d48-bb50-ea88ba2a138b",
+      "name": "Polaris",
+      "publisher": "Vatsin",
+      "version": "1.0.0.331"
+    },
+    {
+      "id": "02be2d15-60fb-48a3-843c-a995f75bbf35",
+      "name": "HOTFIX",
+      "publisher": "PolarisInternal",
+      "version": "1.0.0.335"
+    },
+    {
+      "id": "e474755a-f31b-4e05-956f-6a532805560f",
+      "name": "QualityControl",
+      "publisher": "Vatsin",
+
+      "version": "1.1.0.91"
+
+    },{
+      "id": "6af0f271-a739-48b1-8e6d-071c630bb7aa",
+      "name": "PolarisMart",
+      "publisher": "Vastin",
+      "version": "1.4.0.155"
+    },{
+      "id": "9ae26a43-ec52-4adb-b167-f605dea5b802",
+      "name": "Polaris Report",
+      "publisher": "Vatsin",
+      "version": "1.0.0.79"
+    },{
+      "id": "67c5ed64-c19b-4d0c-90bd-98cd47c35c77",
+  "name": "Immediate Deployment",
+  "publisher": "DynoCore IT Services",
+  "version": "1.0.0.37"
+}
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 90000,
+      "to": 90499
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
